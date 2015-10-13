@@ -1,0 +1,3 @@
+50 words that describe me
+
+calm collective outgoing athletic artistic musical crafty clean organized balanced ethical persuasive philosophical empathetic logical reasonable respectable educated concentrated relaxed free charismatic narcissistic pessimistic humorous depressing uplifting emotional spirited productive comfortable experienced rugged aware friendly thrifty simple sensible cooperative complex confident curious cautious safe determined considerate efficient gentle happy loving
